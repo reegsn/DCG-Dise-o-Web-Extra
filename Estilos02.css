@@ -1,0 +1,423 @@
+div{
+   width: 10px;
+   height: 10px;
+}
+
+.marios{
+  position: relative;
+}
+.M1, .M2{
+   position: absolute;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.M1{
+    display: flex;
+    animation-name: primero;
+    
+    .C1{
+        .R5, .R6, .R11, .R12 {background-color: black;}
+    
+    }
+    .C2{
+        .R3, .R4, .R7, .R9, .R10, .R13, .R14, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R11, .R12{background-color: white;}
+    }
+    .C3{
+        .R2, .R4, .R7, .R8, .R13, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R11, .R12{background-color: white;}
+        .R9{background-color: rgb(137, 164, 228);}
+        .R10{background-color: rgb(46, 78, 150);}
+        .R14{background-color: rgb(150, 95, 56);}
+        .R3{background-color: rgb(124, 38, 38);}
+    }
+    .C4{
+        .R1, .R4, .R5, .R6, .R8, .R15, .R12{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R7{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R10{background-color: rgb(137, 164, 228);}
+        .R11{background-color: rgb(46, 78, 150);}
+        .R9{background-color: rgb(85, 101, 139);}
+        .R14{background-color: rgb(150, 95, 56);}
+        .R2{background-color: rgb(124, 38, 38);}
+        .R13, .R3{background-color: rgb(177, 44, 44);}
+    }
+    .C5{
+        .R1, .R5, .R6, .R9, .R15, .R12{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R4, .R7, .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R11{background-color: rgb(46, 78, 150);}
+        .R10{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R14{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R13, .R2, .R3{background-color: rgb(177, 44, 44);}
+    }
+    .C6{
+        .R1, .R10, .R11, .R14, .R15{background-color: black;}
+        .R6, .R7{background-color: rgb(233, 202, 187);}
+        .R4, .R5, .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R13, .R9, .R12, .R13, .R2, .R3{background-color: rgb(177, 44, 44);}
+    }
+    .C7{
+        .R1, .R4, .R5, .R7, .R13, .R14, .R15{background-color: black;}
+        .R6{background-color: rgb(233, 202, 187);}
+        .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R9{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R2, .R3, .R10, .R11, .R12{background-color: rgb(177, 44, 44);}
+    }
+     .C8{
+        .R1, .R6, .R7, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R4, .R8{background-color: rgb(186, 135, 140);}
+        .R12{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R9{background-color: rgb(85, 101, 139);}
+        .R10{background-color: rgb(89, 64, 157);}
+        .R14{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R2{background-color: rgb(205, 93, 93);}
+        .R3, .R11, .R13{background-color: rgb(177, 44, 44);}
+    }
+     .C9{
+        .R1, .R4, .R7, .R15, .R9{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6, .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R10{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R14{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R2{background-color: rgb(205, 93, 93);}
+        .R3, .R12, .R11, .R13{background-color: rgb(177, 44, 44);}
+    }
+    .C10{
+        .R2, .R4, .R7, .R8, .R10, .R11, .R12, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R9{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R14, .R13{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+    }
+    .C11{
+        .R2, .R4, .R7, .R9, .R13, .R12, .R14, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R11{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R10{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+    }
+    .C12{
+        .R3, .R5, .R6, .R10, .R11{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R{background-color: rgb(177, 44, 44);}
+    }
+
+
+}
+
+
+
+
+
+.M2{
+   display: flex;
+   
+   animation-name: segundo;
+    .C1{
+        .R5, .R6, .R10, .R11{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C2{
+        .R3, .R4, .R7, .R9, .R12, .R13{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R10, .R11{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R{background-color: rgb(177, 44, 44);}
+    
+    }
+     .C3{
+        .R2, .R4, .R7, .R8, .R14, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R12, .R13{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R9, .R10, .R11{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C4{
+        .R1, .R4, .R7, .R8, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R12, .R13{background-color: white;}
+        .R10{background-color: rgb(137, 164, 228);}
+        .R9, .R11{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R14{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R2, .R3{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C5{
+        .R1, .R4, .R5, .R6, .R7, .R8, .R15{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R7{background-color: rgb(186, 135, 140);}
+        .R12, .R13{background-color: white;}
+        .R10{background-color: rgb(137, 164, 228);}
+        .R9, .R11{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R14{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R2, .R3{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C6{
+        .R1, .R5, .R6, .R7, .R8, .R9, .R15{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R7, .R4{background-color: rgb(186, 135, 140);}
+        .R12{background-color: white;}
+        .R10{background-color: rgb(137, 164, 228);}
+        .R10, .R11{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R14, .R13{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R2, .R3{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C7{
+        .R1, .R10, .R11, .R12, .R15{background-color: black;}
+        .R6, .R7{background-color: rgb(233, 202, 187);}
+        .R4, .R5, .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R14{background-color: rgb(150, 95, 56);}
+        .R13{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R2, .R3, .R9{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C8{
+        .R1, .R7, .R4, .R5, .R15{background-color: black;}
+        .R6{background-color: rgb(233, 202, 187);}
+        .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R10{background-color: rgb(137, 164, 228);}
+        .R9{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R13, .R14{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R2, .R3, .R10, .R11, .R12{background-color: rgb(177, 44, 44);}
+    
+    }
+    .C9{
+        .R1, .R7, .R6, .R13, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R4, .R8{background-color: rgb(186, 135, 140);}
+        .R12{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R9, .R10{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R2{background-color: rgb(205, 93, 93);}
+        .R3, .R11{background-color: rgb(177, 44, 44);}
+        .R14{background-color: yellow;}
+    
+    }
+    .C10{
+        .R1, .R7, .R4, .R9, .R14, .R15{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6, .R8{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R10{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R2{background-color: rgb(205, 93, 93);}
+        .R3, .R11, .R12, .R13{background-color: rgb(177, 44, 44);}
+        
+    
+    }
+    .C11{
+        .R1, .R7, .R4, .R8, .R10, .R11, .R12, .R13{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R2{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+        
+    
+    }
+    .C12{
+        .R2, .R4, .R7{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+        
+    
+    }
+    .C13{
+        .R2, .R4, .R7{background-color: black;}
+        .R5{background-color: rgb(233, 202, 187);}
+        .R6{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+        
+    
+    }
+    .C14{
+        .R3, .R5, .R6{background-color: black;}
+        .R{background-color: rgb(233, 202, 187);}
+        .R{background-color: rgb(186, 135, 140);}
+        .R{background-color: white;}
+        .R{background-color: rgb(137, 164, 228);}
+        .R{background-color: rgb(46, 78, 150);}
+        .R{background-color: rgb(85, 101, 139);}
+        .R{background-color: rgb(89, 64, 157);}
+        .R{background-color: rgb(150, 95, 56);}
+        .R{background-color: rgb(215, 141, 88);}
+        .R{background-color: rgb(124, 38, 38);}
+        .R{background-color: rgb(205, 93, 93);}
+        .R3{background-color: rgb(177, 44, 44);}
+        
+    
+    }
+    
+
+
+}
+
+
+
+
+@keyframes primero {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+@keyframes segundo {
+    0%, 49% { opacity: 0; }
+    50%, 100% { opacity: 1; }
+}
